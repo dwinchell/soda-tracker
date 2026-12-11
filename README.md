@@ -46,3 +46,10 @@ npm i @supabase/supabase-js@<version> esbuild
 echo "export * from '@supabase/supabase-js';" > entry.js
 npx esbuild entry.js --bundle --minify --format=esm --outfile=vendor/supabase.js
 ```
+
+## How this was built
+
+Version 2 of this app (October 2026 onward) was built with help from
+[Claude](https://claude.ai) (Anthropic's AI model) through Claude Code.
+Commits Claude wrote carry a `Co-authored-by: Claude ...` trailer. I review
+and merge every change.
